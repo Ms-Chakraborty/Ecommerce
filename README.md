@@ -36,4 +36,12 @@ This Ecommerce website includes:
 ---
 
 ## 📁 Project Structure
-
+Ecommerce/
+├── index.html # Home page
+├── products.html # Products listing
+├── product-details.html # Product details
+├── cart.html # Shopping cart
+├── account.html # User account page
+├── style.css # Stylesheet
+├── images/ # Project assets
+└── README.md # Project documentation
