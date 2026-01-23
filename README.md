@@ -35,4 +35,13 @@ This Ecommerce website includes:
 
 ---
 
-## 📁 Project Structur
+---
+
+##  Getting Started
+
+To view this project locally:
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/Ms-Chakraborty/Ecommerce.git
+
